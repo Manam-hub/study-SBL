@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of בוקר של חיוכים",
+  "description": "An interactive, Mentimeter-style visualization where users share what makes them smile in the morning. Uses Gemini to analyze sentiment and categorize answers.",
+  "requestFramePermissions": []
+}
